@@ -1,1 +1,1 @@
-Welcome to the fEMR-OnChain-Core wiki!
+**Make sure you are using Google Chrome.** Make sure Campaign is set to the correct clinic location or program. It is easiest to tab through each screen. For help contact [Help@TeamfEMR.org](mailto:help@teamfemr.org).
