@@ -1,0 +1,1 @@
+This provides an overview of all patients in a campaign or location seen that day, week, month, etc. Campaign is listed at the top of the page.
